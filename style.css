@@ -1,0 +1,225 @@
+/* =========================================
+   VARIABLES CSS PERSONALIZADAS
+   ========================================= */
+   :root {
+    --primary-color: #2C3E50;    /* Azul Oscuro */
+    --secondary-color: #18BC9C;  /* Verde Turquesa */
+    --accent-color: #F39C12;     /* Naranja/Amarillo */
+    --text-dark: #333333;
+    --light-bg: #f8f9fa;
+    --transition: all 0.3s ease-in-out;
+}
+
+/* =========================================
+   ESTILOS GENERALES
+   ========================================= */
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-dark);
+    scroll-behavior: smooth; /* Para el scroll suave entre secciones */
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: var(--secondary-color);
+    margin: 10px auto 0;
+}
+
+/* =========================================
+   NAVEGACIÓN
+   ========================================= */
+.navbar {
+    background-color: var(--primary-color) !important;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.navbar-brand { color: var(--secondary-color) !important; }
+.nav-link { font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+.nav-link:hover { color: var(--secondary-color) !important; }
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 56px; /* Compensar navbar fijo */
+}
+.hero-bg {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(44, 62, 80, 0.7); /* Overlay oscuro */
+    z-index: -1;
+}
+.hero-content { z-index: 1; }
+.btn-cta {
+    background-color: var(--accent-color);
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 12px 30px;
+    border: none;
+    transition: var(--transition);
+}
+.btn-cta:hover {
+    background-color: #d68910;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================================
+   SERVICIOS
+   ========================================= */
+.service-card {
+    transition: var(--transition);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+.service-img {
+    height: 200px;
+    object-fit: cover;
+}
+.service-icon {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+}
+
+/* =========================================
+   EQUIPO
+   ========================================= */
+.team-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid var(--secondary-color);
+    transition: var(--transition);
+}
+.team-member:hover .team-img {
+    transform: scale(1.05);
+}
+.speciality-badge { background-color: var(--primary-color); }
+
+/* =========================================
+   TESTIMONIOS (CARRUSEL & ANIMACIONES)
+   ========================================= */
+.carousel-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 20px;
+    /* Ocultar barra de scroll nativa */
+    scrollbar-width: none; 
+    -ms-overflow-style: none;
+}
+.carousel-container::-webkit-scrollbar { display: none; }
+
+.testimonial-card {
+    flex: 0 0 calc(25% - 15px); /* 4 cards por vista en desktop */
+    scroll-snap-align: start;
+    background: white;
+    border-radius: 15px;
+    position: relative;
+    padding: 3px; /* Espacio para el borde arcoíris */
+}
+
+/* Animación Latido de Corazón */
+.heartbeat-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--secondary-color);
+    animation: heartbeat 1.5s infinite;
+}
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    15% { transform: scale(1.1); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.1); }
+    60% { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+
+/* Animación Borde Arcoíris */
+.rainbow-border {
+    background: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff);
+    background-size: 400% 400%;
+    animation: rainbow 5s ease infinite;
+}
+.rainbow-border .card-body {
+    background: white;
+    border-radius: 12px;
+    height: 100%;
+}
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.slider-btn { border-color: var(--primary-color); color: var(--primary-color); }
+.slider-btn:hover { background-color: var(--primary-color); color: white; }
+
+/* =========================================
+   CONTACTO
+   ========================================= */
+.contact-card { transition: var(--transition); border-radius: 15px; }
+.contact-card:hover { transform: scale(1.03); background-color: var(--primary-color); color: white !important;}
+.contact-card:hover h3, .contact-card:hover p { color: white !important; }
+.contact-card:hover i { color: var(--secondary-color) !important; }
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.footer { background-color: var(--primary-color); }
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: var(--transition);
+}
+.social-icons a:hover { color: var(--accent-color); transform: translateY(-3px); display: inline-block; }
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVIDAD)
+   ========================================= */
+@media (max-width: 992px) {
+    .testimonial-card { flex: 0 0 calc(50% - 10px); } /* 2 cards en tablet */
+}
+@media (max-width: 576px) {
+    .testimonial-card { flex: 0 0 100%; } /* 1 card en móvil */
+    .hero-section { min-height: 100vh; }
+    .display-3 { font-size: 2.5rem; }
+}

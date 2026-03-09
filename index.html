@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria | Cuidado Especializado</title>
+    <meta name="description" content="Servicios veterinarios de alta calidad: consultas, cirugías y peluquería canina y felina.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio"><i class="fa-solid fa-paw"></i> VetCare</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Clientes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section">
+        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" alt="Perro feliz en la veterinaria" class="hero-bg">
+        <div class="hero-content text-center text-white">
+            <div class="container">
+                <h1 class="display-3 fw-bold mb-3">Cuidamos a tu mejor amigo 🐶🐱</h1>
+                <p class="lead mb-4">Atención veterinaria integral con el amor y la profesionalidad que tu mascota merece.</p>
+                <a href="#contacto" class="btn btn-cta btn-lg">Reserva una Cita</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="text-center mb-5 section-title">Nuestros Servicios</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 service-card border-0 shadow-sm">
+                        <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" class="card-img-top service-img" alt="Consulta General">
+                        <div class="card-body text-center">
+                            <i class="fa-solid fa-stethoscope service-icon mb-3"></i>
+                            <h4 class="card-title">Consulta General</h4>
+                            <p class="card-text text-muted">Chequeos preventivos, vacunación y diagnóstico para mantener la salud óptima de tu mascota.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 service-card border-0 shadow-sm">
+                        <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" class="card-img-top service-img" alt="Cirugías">
+                        <div class="card-body text-center">
+                            <i class="fa-solid fa-syringe service-icon mb-3"></i>
+                            <h4 class="card-title">Cirugías</h4>
+                            <p class="card-text text-muted">Procedimientos quirúrgicos seguros con equipos de última tecnología y monitoreo constante.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 service-card border-0 shadow-sm">
+                        <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" class="card-img-top service-img" alt="Peluquería">
+                        <div class="card-body text-center">
+                            <i class="fa-solid fa-scissors service-icon mb-3"></i>
+                            <h4 class="card-title">Peluquería</h4>
+                            <p class="card-text text-muted">Baños, cortes de raza, corte de uñas y limpieza de oídos para que luzcan y se sientan genial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo" class="py-5">
+        <div class="container py-4">
+            <h2 class="text-center mb-5 section-title">Nuestro Equipo Médico</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4 text-center">
+                    <div class="team-member">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Dra. Ana López" class="rounded-circle mb-3 team-img shadow">
+                        <h4>Dra. Ana López</h4>
+                        <span class="badge rounded-pill mb-2 speciality-badge">Médico General</span>
+                        <p class="text-muted">Especialista en medicina preventiva y cuidado felino.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="team-member">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Dr. Carlos Méndez" class="rounded-circle mb-3 team-img shadow">
+                        <h4>Dr. Carlos Méndez</h4>
+                        <span class="badge rounded-pill mb-2 speciality-badge">Cirujano</span>
+                        <p class="text-muted">Experto en traumatología y cirugías de tejidos blandos.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="team-member">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dra. Laura Gómez" class="rounded-circle mb-3 team-img shadow">
+                        <h4>Dra. Laura Gómez</h4>
+                        <span class="badge rounded-pill mb-2 speciality-badge">Dermatología</span>
+                        <p class="text-muted">Apasionada por el cuidado de la piel y alergias en mascotas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="py-5 bg-light overflow-hidden">
+        <div class="container py-4">
+            <h2 class="text-center mb-4 section-title">Lo que dicen nuestros clientes</h2>
+            
+            <div class="d-flex justify-content-end mb-3 gap-2">
+                <button class="btn btn-outline-primary slider-btn" id="btn-prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="btn btn-outline-primary slider-btn" id="btn-next" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+            <div class="carousel-container" id="testimonial-track">
+                <div class="testimonial-card rainbow-border">
+                    <div class="card-body text-center p-4">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Cliente" class="heartbeat-img mb-3">
+                        <h5 class="card-title">María F.</h5>
+                        <p class="card-text">"Excelente servicio, salvaron a mi perrito. ¡Muy recomendados! ⭐⭐⭐⭐⭐"</p>
+                        <i class="fa-solid fa-heart text-danger"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rainbow-border">
+                    <div class="card-body text-center p-4">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Cliente" class="heartbeat-img mb-3">
+                        <h5 class="card-title">José P.</h5>
+                        <p class="card-text">"La peluquería dejó a mi gato hermoso. Trato súper amable. 🐱✨"</p>
+                        <i class="fa-solid fa-cat text-warning"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rainbow-border">
+                    <div class="card-body text-center p-4">
+                        <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Cliente" class="heartbeat-img mb-3">
+                        <h5 class="card-title">Carmen R.</h5>
+                        <p class="card-text">"La Dra. Ana es un ángel. Explicó todo con mucha paciencia. 🩺💖"</p>
+                        <i class="fa-solid fa-shield-dog text-primary"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rainbow-border">
+                    <div class="card-body text-center p-4">
+                        <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Cliente" class="heartbeat-img mb-3">
+                        <h5 class="card-title">Luis A.</h5>
+                        <p class="card-text">"Instalaciones limpias y modernas. Mi perro ya no le teme al veterinario. 🐕‍🦺"</p>
+                        <i class="fa-solid fa-bone text-secondary"></i>
+                    </div>
+                </div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">Juana M.</h5><p class="card-text">"Rápidos y precisos en el diagnóstico. ¡Mil gracias! 🙌"</p><i class="fa-solid fa-star text-warning"></i></div></div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/men/66.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">Pedro S.</h5><p class="card-text">"Precios justos y atención de primera. Volveremos siempre. 💸❤️"</p><i class="fa-solid fa-thumbs-up text-primary"></i></div></div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/women/77.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">Rosa G.</h5><p class="card-text">"Operaron a mi gatita y la recuperación fue un éxito total. 🐾"</p><i class="fa-solid fa-kit-medical text-success"></i></div></div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/men/88.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">David T.</h5><p class="card-text">"El mejor equipo veterinario de la ciudad, sin lugar a dudas. 🏆"</p><i class="fa-solid fa-award text-warning"></i></div></div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/women/90.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">Ana V.</h5><p class="card-text">"Me encanta cómo tratan a los animales, se nota la vocación. 💕"</p><i class="fa-solid fa-heart-pulse text-danger"></i></div></div>
+                <div class="testimonial-card rainbow-border"><div class="card-body text-center p-4"><img src="https://randomuser.me/api/portraits/men/91.jpg" alt="Cliente" class="heartbeat-img mb-3"><h5 class="card-title">Miguel H.</h5><p class="card-text">"Siempre resuelven mis dudas por WhatsApp rapidísimo. 📱👍"</p><i class="fa-brands fa-whatsapp text-success"></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5">
+        <div class="container py-4">
+            <h2 class="text-center mb-5 section-title">Contáctanos</h2>
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="card contact-card shadow h-100 p-4 border-0 text-center">
+                        <i class="fa-solid fa-phone-volume display-3 text-primary mb-3"></i>
+                        <h3>Llámanos</h3>
+                        <p class="display-6 fw-bold text-dark mb-4">+1 (809) 555-0123</p>
+                        <a href="https://wa.me/18095550123" target="_blank" class="btn btn-success btn-lg rounded-pill px-4">
+                            <i class="fa-brands fa-whatsapp me-2"></i> Escríbenos por WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="card shadow p-4 border-0 h-100">
+                        <form id="contactForm" class="needs-validation" novalidate>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                                <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo Electrónico</label>
+                                <input type="email" class="form-control" id="email" required>
+                                <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Tu Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                                <div class="invalid-feedback">Escribe tu mensaje antes de enviar.</div>
+                            </div>
+                            <button type="submit" class="btn btn-cta w-100">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer py-5 text-white">
+        <div class="container text-center">
+            <div class="social-icons mb-4">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            <p class="mb-1"><i class="fa-solid fa-location-dot me-2"></i> Av. Winston Churchill, Santo Domingo, Rep. Dom.</p>
+            <p class="mb-3"><i class="fa-solid fa-clock me-2"></i> Lunes a Sábado: 8:00 AM - 8:00 PM</p>
+            <hr class="border-secondary">
+            <small>&copy; 2026 Clínica Veterinaria VetCare. Todos los derechos reservados.</small>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4">
+                <div class="modal-body">
+                    <i class="fa-solid fa-envelope-circle-check display-1 text-success mb-3"></i>
+                    <h3 class="modal-title mb-2">¡Preparando tu correo! 🚀</h3>
+                    <p>Estamos abriendo tu aplicación de correo para enviar el mensaje. ¡Gracias por contactarnos! 🐾</p>
+                    <button type="button" class="btn btn-primary mt-3" data-bs-dismiss="modal">Entendido</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
